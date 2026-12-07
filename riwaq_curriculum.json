@@ -1,0 +1,509 @@
+{
+  "version": 1,
+  "updatedAt": "2026-12-07",
+  "disclaimer": "مبادرة طلابية مستقلة غير رسمية لتنظيم دراسة طلاب الرواق الأزهري للعلوم الشرعية والعربية، مجانية بالكامل وبدون إعلانات.",
+  "madhhabSelectionVideos": [
+    {
+      "title": "مقدمة: كيف تختار مذهبك الفقهي؟ (قائمة المحاضرات)",
+      "url": "https://www.youtube.com/playlist?list=PL2WdBVb2FEwZH38UD5P2ozdT_evPbdFuJ",
+      "note": "شاهد التسجيلات التعريفية للمذاهب الأربعة قبل الاستقرار على مذهب"
+    }
+  ],
+  "guideSections": [
+    {
+      "title": "نظام الدراسة الأونلاين واستمارة الحضور",
+      "body": "تُرفع المحاضرات المسجلة عبر يوتيوب، وتنزل استمارة الحضور (Google Form) يومي الإثنين والخميس من كل أسبوع. احرص على تسجيل حضورك في الموعد المحدد لأن نسبة الحضور أساسية لدخول الامتحان."
+    },
+    {
+      "title": "مكتبة الكتب والملخصات والامتحانات",
+      "body": "يمكنك فتح مجلدات الكتب والملخصات والامتحانات السابقة مباشرة من داخل كل مادة، أو تحميلها على جهازك للمذاكرة أوفلاين. كما يمكنك تدوين ملاحظاتك الشخصية على كل مادة وتتزامن تلقائياً بين الموبايل والكمبيوتر."
+    },
+    {
+      "title": "مرونة تحديث المنهج للدفعات القادمة",
+      "body": "هذا المسار مبني بالكامل على ملف منهج مرن (JSON)؛ يمكن إضافة المراحل المتوسطة والتخصصية أو تعديل وحذف أي مادة أو رابط محاضرات من الإعدادات دون الحاجة لتحديث التطبيق."
+    }
+  ],
+  "generalResources": [
+    {
+      "title": "مكتبة الكتب الكاملة",
+      "url": "",
+      "note": "جميع كتب المرحلة التمهيدية"
+    },
+    {
+      "title": "ملخصات الدفعات السابقة والملفات العامة",
+      "url": "",
+      "note": "ملخصات ومذكرات مساعدة"
+    },
+    {
+      "title": "أرشيف الامتحانات السابقة",
+      "url": "",
+      "note": "نماذج امتحانات للتمهيدي"
+    },
+    {
+      "title": "دليل ومعلومات الرواق الأزهري",
+      "url": "",
+      "note": "التقديم، الأوراق، وأروقة المحافظات"
+    }
+  ],
+  "stages": [
+    {
+      "id": "tamhidi",
+      "title": "المرحلة التمهيدية",
+      "subtitle": "التأسيس في العلوم الشرعية والعربية",
+      "levels": [
+        {
+          "id": "tamhidi_l1",
+          "title": "المستوى الأول",
+          "subjects": [
+            {
+              "id": "t1_aqeedah",
+              "title": "العقيدة",
+              "madhhab": null,
+              "books": [
+                {
+                  "title": "كتاب العقيدة المقرر (مجلد الكتب)",
+                  "url": "",
+                  "note": "PDF"
+                }
+              ],
+              "summaries": [
+                {
+                  "title": "ملخصات العقيدة (دفعات سابقة)",
+                  "url": "",
+                  "note": "ملخص"
+                }
+              ],
+              "exams": [
+                {
+                  "title": "امتحانات العقيدة السابقة",
+                  "url": "",
+                  "note": "نماذج"
+                }
+              ],
+              "lectureBatches": [
+                {
+                  "batchName": "أرشيف الدفعة السابقة",
+                  "playlistUrl": "https://www.youtube.com/playlist?list=PL2WdBVb2FEwZH38UD5P2ozdT_evPbdFuJ",
+                  "lectures": [
+                    {
+                      "id": "t1_aq_1",
+                      "order": 1,
+                      "title": "المحاضرة 1: مدخل إلى علم العقيدة",
+                      "videoUrl": "https://www.youtube.com/playlist?list=PL2WdBVb2FEwZH38UD5P2ozdT_evPbdFuJ"
+                    },
+                    {
+                      "id": "t1_aq_2",
+                      "order": 2,
+                      "title": "المحاضرة 2: أركان الإيمان والإلهيات",
+                      "videoUrl": "https://www.youtube.com/playlist?list=PL2WdBVb2FEwZH38UD5P2ozdT_evPbdFuJ"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "t1_tafsir",
+              "title": "التفسير وعلوم القرآن",
+              "madhhab": null,
+              "books": [
+                {
+                  "title": "كتاب التفسير المقرر",
+                  "url": "",
+                  "note": "PDF"
+                }
+              ],
+              "summaries": [
+                {
+                  "title": "ملخصات التفسير",
+                  "url": "",
+                  "note": "ملخص"
+                }
+              ],
+              "exams": [
+                {
+                  "title": "امتحانات التفسير السابقة",
+                  "url": "",
+                  "note": "نماذج"
+                }
+              ],
+              "lectureBatches": [
+                {
+                  "batchName": "أرشيف الدفعة السابقة",
+                  "playlistUrl": "https://www.youtube.com/playlist?list=PL2WdBVb2FEwZH38UD5P2ozdT_evPbdFuJ",
+                  "lectures": [
+                    {
+                      "id": "t1_taf_1",
+                      "order": 1,
+                      "title": "المحاضرة 1: مقدمات علم التفسير",
+                      "videoUrl": "https://www.youtube.com/playlist?list=PL2WdBVb2FEwZH38UD5P2ozdT_evPbdFuJ"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "t1_hadith",
+              "title": "الحديث وعلومه",
+              "madhhab": null,
+              "books": [
+                {
+                  "title": "كتاب الحديث المقرر",
+                  "url": "",
+                  "note": "PDF"
+                }
+              ],
+              "summaries": [
+                {
+                  "title": "ملخصات الحديث",
+                  "url": "",
+                  "note": "ملخص"
+                }
+              ],
+              "exams": [
+                {
+                  "title": "امتحانات الحديث السابقة",
+                  "url": "",
+                  "note": "نماذج"
+                }
+              ],
+              "lectureBatches": [
+                {
+                  "batchName": "أرشيف الدفعة السابقة",
+                  "playlistUrl": "https://www.youtube.com/playlist?list=PL2WdBVb2FEwZH38UD5P2ozdT_evPbdFuJ",
+                  "lectures": [
+                    {
+                      "id": "t1_had_1",
+                      "order": 1,
+                      "title": "المحاضرة 1: مدخل إلى علم الحديث",
+                      "videoUrl": "https://www.youtube.com/playlist?list=PL2WdBVb2FEwZH38UD5P2ozdT_evPbdFuJ"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "t1_quran_tajweed",
+              "title": "القرآن الكريم والتجويد",
+              "madhhab": null,
+              "books": [
+                {
+                  "title": "كتاب التجويد المقرر",
+                  "url": "",
+                  "note": "PDF"
+                }
+              ],
+              "summaries": [
+                {
+                  "title": "ملخصات التجويد",
+                  "url": "",
+                  "note": "ملخص"
+                }
+              ],
+              "exams": [
+                {
+                  "title": "امتحانات التجويد السابقة",
+                  "url": "",
+                  "note": "نماذج"
+                }
+              ],
+              "lectureBatches": [
+                {
+                  "batchName": "أرشيف الدفعة السابقة",
+                  "playlistUrl": "https://www.youtube.com/playlist?list=PL2WdBVb2FEwZH38UD5P2ozdT_evPbdFuJ",
+                  "lectures": [
+                    {
+                      "id": "t1_taj_1",
+                      "order": 1,
+                      "title": "المحاضرة 1: أحكام النون الساكنة والتنوين",
+                      "videoUrl": "https://www.youtube.com/playlist?list=PL2WdBVb2FEwZH38UD5P2ozdT_evPbdFuJ"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "t1_nahw",
+              "title": "النحو",
+              "madhhab": null,
+              "books": [
+                {
+                  "title": "كتاب النحو المقرر",
+                  "url": "",
+                  "note": "PDF"
+                }
+              ],
+              "summaries": [
+                {
+                  "title": "ملخصات النحو",
+                  "url": "",
+                  "note": "ملخص"
+                }
+              ],
+              "exams": [
+                {
+                  "title": "امتحانات النحو السابقة",
+                  "url": "",
+                  "note": "نماذج"
+                }
+              ],
+              "lectureBatches": [
+                {
+                  "batchName": "أرشيف الدفعة السابقة",
+                  "playlistUrl": "https://www.youtube.com/playlist?list=PL2WdBVb2FEwZH38UD5P2ozdT_evPbdFuJ",
+                  "lectures": [
+                    {
+                      "id": "t1_nah_1",
+                      "order": 1,
+                      "title": "المحاضرة 1: الكلام وما يتألف منه",
+                      "videoUrl": "https://www.youtube.com/playlist?list=PL2WdBVb2FEwZH38UD5P2ozdT_evPbdFuJ"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "t1_sarf",
+              "title": "الصرف",
+              "madhhab": null,
+              "books": [
+                {
+                  "title": "كتاب الصرف المقرر",
+                  "url": "",
+                  "note": "PDF"
+                }
+              ],
+              "summaries": [
+                {
+                  "title": "ملخصات الصرف",
+                  "url": "",
+                  "note": "ملخص"
+                }
+              ],
+              "exams": [
+                {
+                  "title": "امتحانات الصرف السابقة",
+                  "url": "",
+                  "note": "نماذج"
+                }
+              ],
+              "lectureBatches": [
+                {
+                  "batchName": "أرشيف الدفعة السابقة",
+                  "playlistUrl": "https://www.youtube.com/playlist?list=PL2WdBVb2FEwZH38UD5P2ozdT_evPbdFuJ",
+                  "lectures": [
+                    {
+                      "id": "t1_sar_1",
+                      "order": 1,
+                      "title": "المحاضرة 1: الميزان الصرفي",
+                      "videoUrl": "https://www.youtube.com/playlist?list=PL2WdBVb2FEwZH38UD5P2ozdT_evPbdFuJ"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "t1_tasawwuf",
+              "title": "التصوف والأخلاق",
+              "madhhab": null,
+              "books": [
+                {
+                  "title": "كتاب التصوف المقرر",
+                  "url": "",
+                  "note": "PDF"
+                }
+              ],
+              "summaries": [
+                {
+                  "title": "ملخصات التصوف",
+                  "url": "",
+                  "note": "ملخص"
+                }
+              ],
+              "exams": [
+                {
+                  "title": "امتحانات التصوف السابقة",
+                  "url": "",
+                  "note": "نماذج"
+                }
+              ],
+              "lectureBatches": [
+                {
+                  "batchName": "أرشيف الدفعة السابقة",
+                  "playlistUrl": "https://www.youtube.com/playlist?list=PL2WdBVb2FEwZH38UD5P2ozdT_evPbdFuJ",
+                  "lectures": [
+                    {
+                      "id": "t1_tas_1",
+                      "order": 1,
+                      "title": "المحاضرة 1: التزكية وأعمال القلوب",
+                      "videoUrl": "https://www.youtube.com/playlist?list=PL2WdBVb2FEwZH38UD5P2ozdT_evPbdFuJ"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "t1_fiqh_shafii",
+              "title": "الفقه الشافعي",
+              "madhhab": "SHAFII",
+              "books": [
+                {
+                  "title": "كتاب الفقه الشافعي المقرر",
+                  "url": "",
+                  "note": "PDF"
+                }
+              ],
+              "summaries": [
+                {
+                  "title": "ملخصات الفقه الشافعي",
+                  "url": "",
+                  "note": "ملخص"
+                }
+              ],
+              "exams": [
+                {
+                  "title": "امتحانات الفقه الشافعي",
+                  "url": "",
+                  "note": "نماذج"
+                }
+              ],
+              "lectureBatches": [
+                {
+                  "batchName": "أرشيف الدفعة السابقة",
+                  "playlistUrl": "https://www.youtube.com/playlist?list=PL2WdBVb2FEwZH38UD5P2ozdT_evPbdFuJ",
+                  "lectures": [
+                    {
+                      "id": "t1_fs_1",
+                      "order": 1,
+                      "title": "المحاضرة 1: كتاب الطهارة (شافعي)",
+                      "videoUrl": "https://www.youtube.com/playlist?list=PL2WdBVb2FEwZH38UD5P2ozdT_evPbdFuJ"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "t1_fiqh_hanafi",
+              "title": "الفقه الحنفي",
+              "madhhab": "HANAFI",
+              "books": [
+                {
+                  "title": "كتاب الفقه الحنفي المقرر",
+                  "url": "",
+                  "note": "PDF"
+                }
+              ],
+              "summaries": [
+                {
+                  "title": "ملخصات الفقه الحنفي",
+                  "url": "",
+                  "note": "ملخص"
+                }
+              ],
+              "exams": [
+                {
+                  "title": "امتحانات الفقه الحنفي",
+                  "url": "",
+                  "note": "نماذج"
+                }
+              ],
+              "lectureBatches": [
+                {
+                  "batchName": "أرشيف الدفعة السابقة",
+                  "playlistUrl": "https://www.youtube.com/playlist?list=PL2WdBVb2FEwZH38UD5P2ozdT_evPbdFuJ",
+                  "lectures": [
+                    {
+                      "id": "t1_fh_1",
+                      "order": 1,
+                      "title": "المحاضرة 1: كتاب الطهارة (حنفي)",
+                      "videoUrl": "https://www.youtube.com/playlist?list=PL2WdBVb2FEwZH38UD5P2ozdT_evPbdFuJ"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "t1_fiqh_maliki",
+              "title": "الفقه المالكي",
+              "madhhab": "MALIKI",
+              "books": [
+                {
+                  "title": "كتاب الفقه المالكي المقرر",
+                  "url": "",
+                  "note": "PDF"
+                }
+              ],
+              "summaries": [
+                {
+                  "title": "ملخصات الفقه المالكي",
+                  "url": "",
+                  "note": "ملخص"
+                }
+              ],
+              "exams": [
+                {
+                  "title": "امتحانات الفقه المالكي",
+                  "url": "",
+                  "note": "نماذج"
+                }
+              ],
+              "lectureBatches": [
+                {
+                  "batchName": "أرشيف الدفعة السابقة",
+                  "playlistUrl": "https://www.youtube.com/playlist?list=PL2WdBVb2FEwZH38UD5P2ozdT_evPbdFuJ",
+                  "lectures": [
+                    {
+                      "id": "t1_fm_1",
+                      "order": 1,
+                      "title": "المحاضرة 1: كتاب الطهارة (مالكي)",
+                      "videoUrl": "https://www.youtube.com/playlist?list=PL2WdBVb2FEwZH38UD5P2ozdT_evPbdFuJ"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "t1_fiqh_hanbali",
+              "title": "الفقه الحنبلي",
+              "madhhab": "HANBALI",
+              "books": [
+                {
+                  "title": "كتاب الفقه الحنبلي المقرر",
+                  "url": "",
+                  "note": "PDF"
+                }
+              ],
+              "summaries": [
+                {
+                  "title": "ملخصات الفقه الحنبلي",
+                  "url": "",
+                  "note": "ملخص"
+                }
+              ],
+              "exams": [
+                {
+                  "title": "امتحانات الفقه الحنبلي",
+                  "url": "",
+                  "note": "نماذج"
+                }
+              ],
+              "lectureBatches": [
+                {
+                  "batchName": "أرشيف الدفعة السابقة",
+                  "playlistUrl": "https://www.youtube.com/playlist?list=PL2WdBVb2FEwZH38UD5P2ozdT_evPbdFuJ",
+                  "lectures": [
+                    {
+                      "id": "t1_fhb_1",
+                      "order": 1,
+                      "title": "المحاضرة 1: كتاب الطهارة (حنبلي)",
+                      "videoUrl": "https://www.youtube.com/playlist?list=PL2WdBVb2FEwZH38UD5P2ozdT_evPbdFuJ"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
